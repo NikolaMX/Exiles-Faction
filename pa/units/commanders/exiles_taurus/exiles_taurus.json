@@ -239,15 +239,7 @@
         },
         "sing_selection_response": {
             "cue": "/SE/UI/plus/sing"
-        },
-        "selection_icon": {
-            "diameter": 6
-        },
-        "mesh_bounds": [
-            12,
-            12,
-            12
-        ]
+        }
     },
     "catalog_object_name": "TankAeson",
     "client": {
