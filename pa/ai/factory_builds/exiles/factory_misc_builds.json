@@ -38,7 +38,7 @@
       "name": "Exiles - Nuke Missile - N2",
       "to_build": "ExilesNukeMissileN2",
       "instance_count": -1,
-      "priority": 0,
+      "priority": 151,
       "builders": ["ExilesNukeSilo"],
       "build_conditions": [
         [
@@ -53,7 +53,7 @@
       "instance_count": 2,
       "min_num_assisters": 3,
       "max_num_assisters": 12,
-      "priority": 0,
+      "priority": 387,
       "builders": ["ExilesNukeSilo"],
       "build_conditions": [
         [
