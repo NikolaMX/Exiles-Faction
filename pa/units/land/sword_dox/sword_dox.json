@@ -68,9 +68,9 @@
   "model": {
     "filename": "/pa/units/land/sword_dox/assault_bot.papa",
     "animations": {
-      "death01": "/pa/units/land/sword_dox/assault_bot_anim_death01.papa",
+      "death01": "/pa/units/land/assault_bot/assault_bot_anim_death01.papa",
       "walk": "/pa/units/land/sword_dox/assault_bot_anim_run.papa",
-      "idle": "/pa/units/land/sword_dox/assault_bot_anim_idle.papa",
+      "idle": "/pa/units/land/assault_bot/assault_bot_anim_idle.papa",
       "firing": "/pa/units/land/sword_dox/assault_bot_anim_stab.papa"
     },
     "animtree": "/pa/units/land/sword_dox/bipedal_mech_anim_tree.json",
