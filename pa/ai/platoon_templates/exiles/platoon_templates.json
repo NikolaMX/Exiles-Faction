@@ -1,5 +1,13 @@
 {
   "platoon_templates": {
+    "Exiles_Lamya": {
+      "units": [
+        {
+          "unit_types": "Structure & Artillery & Factory & Custom6",
+          "max_count": 1
+        }
+      ]
+    },
     "Exiles_Bot_Scout": {
       "units": [{ "unit_types": "Bot & Scout & Custom6", "max_count": 1 }]
     },
