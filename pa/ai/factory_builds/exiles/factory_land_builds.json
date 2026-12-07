@@ -68,7 +68,6 @@
             "compare0": "<",
             "value0": 150
           },
-          { "test_type": "CanDeployLandFromBase", "boolean": true },
           { "test_type": "HaveFullPlanetIntel", "boolean": false }
         ],
         [
@@ -85,7 +84,6 @@
             "compare0": "<",
             "value0": 1
           },
-          { "test_type": "CanDeployLandFromBase", "boolean": true },
           { "test_type": "HaveFullPlanetIntel", "boolean": false }
         ]
       ]
@@ -101,7 +99,6 @@
         [
           { "test_type": "AloneOnPlanet", "boolean": false },
           { "test_type": "CanAffordBuildDemand" },
-          { "test_type": "CanDeployLandFromBase", "boolean": true },
           {
             "test_type": "UnitRatioOnPlanet",
             "unit_type_string0": "Land & Mobile & (Scout | Radar)",
@@ -332,7 +329,6 @@
         [
           { "test_type": "AloneOnPlanet", "boolean": false },
           { "test_type": "CanAffordBuildDemand" },
-          { "test_type": "CanDeployLandFromBase", "boolean": true },
           {
             "test_type": "UnitRatioOnPlanet",
             "unit_type_string0": "Land & Mobile & (Scout | Radar)",
