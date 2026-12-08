@@ -140,6 +140,7 @@
       "build_conditions": [
         [
           { "test_type": "AloneOnPlanet", "boolean": false },
+          { "test_type": "CanDeployLandFromBase", "boolean": true },
           { "test_type": "CanAffordBuildDemand" }
         ],
         [
@@ -650,6 +651,7 @@
       "build_conditions": [
         [
           { "test_type": "AloneOnPlanet", "boolean": false },
+          { "test_type": "CanDeployLandFromBase", "boolean": true },
           { "test_type": "CanAffordBuildDemand" }
         ],
         [
@@ -722,7 +724,6 @@
         [
           { "test_type": "AloneOnPlanet", "boolean": false },
           { "test_type": "CanAffordBuildDemand" },
-          { "test_type": "CanDeployLandFromBase", "boolean": true },
           {
             "test_type": "UnitRatioOnPlanet",
             "unit_type_string0": "(Tank | Bot) & (Artillery | Tactical)",
@@ -892,7 +893,6 @@
       "build_conditions": [
         [
           { "test_type": "AloneOnPlanet", "boolean": false },
-          { "test_type": "CanDeployLandFromBase", "boolean": true },
           { "test_type": "CanAffordBuildDemand" }
         ],
         [
