@@ -4,7 +4,7 @@
     "firing_arc_pitch": 360,
     "firing_arc_yaw": 360,
     "idle_aim_delay": 0,
-    "max_range": 5000,
+    "max_range": 130,
     "auto_fire_when_charged": true,
     "start_fully_charged": false,
     "fire_delay": 45,
