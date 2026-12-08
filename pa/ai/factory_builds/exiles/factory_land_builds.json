@@ -159,6 +159,7 @@
         ],
         [
           { "test_type": "BaseThreatened", "boolean": false },
+          { "test_type": "CanDeployLandFromBase", "boolean": true },
           {
             "test_type": "UnitCountOnPlanet",
             "unit_type_string0": "(Tank | Air) & Factory",
@@ -175,6 +176,7 @@
         ],
         [
           { "test_type": "BaseThreatened", "boolean": false },
+          { "test_type": "CanDeployLandFromBase", "boolean": true },
           {
             "test_type": "UnitCountOnPlanet",
             "unit_type_string0": "(Tank | Air) & Factory",
