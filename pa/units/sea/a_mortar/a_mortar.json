@@ -16,6 +16,7 @@
 		"UNITTYPE_Mobile",
 		"UNITTYPE_Offense",
 		"UNITTYPE_Basic",
+		"UNITTYPE_Artillery",
 		"UNITTYPE_FactoryBuild"
 	],
 	"guard_layer": "WL_AnySurface",

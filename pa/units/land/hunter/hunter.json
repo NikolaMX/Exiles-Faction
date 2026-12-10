@@ -27,6 +27,7 @@
         "UNITTYPE_Mobile",
         "UNITTYPE_Land",
         "UNITTYPE_Basic",
+        "UNITTYPE_Artillery",
         "UNITTYPE_FactoryBuild"
     ],
     "transportable": {

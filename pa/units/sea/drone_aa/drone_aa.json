@@ -56,7 +56,7 @@
         "animations": {
             "idle": "/pa/units/sea/drone_aa/drone_aa_anim_idle.papa",
             "start": "/pa/units/sea/drone_aa/drone_aa_anim_start.papa",
-            "end": "/pa/units/sea/drone_aa/drone_aa_anim_stop.papa.papa"
+            "end": "/pa/units/sea/drone_aa/drone_aa_anim_stop.papa"
         },
         "animtree": "/pa/units/sea/drone_aa/drone_aa_anim_tree.json"
     },

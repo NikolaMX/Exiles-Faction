@@ -15,7 +15,8 @@
 		"UNITTYPE_Land",
 		"UNITTYPE_Defense",
 		"UNITTYPE_FabAdvBuild",
-		"UNITTYPE_CombatFabAdvBuild"
+		"UNITTYPE_CombatFabAdvBuild",
+		"UNITTYPE_Shield"
 	],
 	"command_caps": [
 		"ORDER_Attack"

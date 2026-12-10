@@ -65,9 +65,7 @@
 	},
 	"model": {
 		"filename": "/pa/units/land/tank_heavy_adv/tank_heavy_adv.papa",
-		"animations": {
-			"hover": "/pa/units/land/tank_heavy_adv/tank_heavy_adv_anim_idle.papa"
-		},
+		"animations": {},
 		"animtree": "/pa/units/land/tank_heavy_adv/tank_heavy_adv_anim_tree.json"
 	},
 	"maintain_priority_target": false,

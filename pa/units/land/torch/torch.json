@@ -124,6 +124,7 @@
         "UNITTYPE_FactoryBuild",
         "UNITTYPE_CannonBuildable",
         "UNITTYPE_Offense",
+        "UNITTYPE_Artillery",
         "UNITTYPE_Custom6"
     ],
     "command_caps": [

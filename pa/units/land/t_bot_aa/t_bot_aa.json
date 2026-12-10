@@ -136,6 +136,7 @@
     "UNITTYPE_Land",
     "UNITTYPE_Advanced",
     "UNITTYPE_FactoryBuild",
+    "UNITTYPE_AirDefense",
     "UNITTYPE_CannonBuildable"
   ]
 }

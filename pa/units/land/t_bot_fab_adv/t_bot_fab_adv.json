@@ -86,7 +86,7 @@
     "tools": [
         {
             "spec_id": "/pa/units/land/t_bot_fab_adv/adv_build_arm.json",
-            "aim_bone": "socket_aim"
+            "aim_bone": "bone_turret"
         }
     ],
     "events": {

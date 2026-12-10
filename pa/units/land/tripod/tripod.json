@@ -28,6 +28,7 @@
     "UNITTYPE_Land",
     "UNITTYPE_Important",
     "UNITTYPE_Advanced",
+    "UNITTYPE_Artillery",
     "UNITTYPE_Amphibious"
   ],
   "command_caps": [

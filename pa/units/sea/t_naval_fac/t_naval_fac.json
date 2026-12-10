@@ -67,8 +67,7 @@
 	},
 	"tools": [
 		{
-			"spec_id": "/pa/units/sea/t_naval_fac/t_naval_fac_build_arm.json",
-			"aim_bone": "bone_root"
+			"spec_id": "/pa/units/sea/t_naval_fac/t_naval_fac_build_arm.json"
 		}
 	],
 	"events": {
