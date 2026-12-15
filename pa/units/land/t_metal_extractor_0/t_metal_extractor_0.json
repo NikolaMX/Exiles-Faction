@@ -36,12 +36,6 @@
 	],
 	"tools": [
 		{
-			"spec_id": "/pa/units/land/t_metal_extractor_0/t_metal_extractor_0_weapon.json",
-			"aim_bone": "bone_root",
-			"muzzle_bone": "bone_root",
-			"show_range": false
-		},
-		{
 			"aim_bone": "bone_root",
 			"muzzle_bone": "bone_root",
 			"secondary_weapon": true,

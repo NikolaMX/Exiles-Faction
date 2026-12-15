@@ -21,12 +21,15 @@
 	"self_destruct": true,
 	"only_fire_once": true,
 	
-	"auto_attack": false,
-	"manual_fire": true,
-	"auto_task_type": "none",
+	"auto_attack": true,
+	"auto_fire_when_charged": true,
 	
-	"no_busy_auto_attack": true,
 	"target_layers": [
-		"WL_AnyHorizontalGroundOrWaterSurface"
+		"WL_LandHorizontal",
+		"WL_WaterSurface",
+		"WL_Seafloor",
+		"WL_Underwater",
+		"WL_Air",
+		"WL_Orbital"
 	]
 }
