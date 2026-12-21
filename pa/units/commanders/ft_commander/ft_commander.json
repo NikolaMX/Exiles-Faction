@@ -55,6 +55,11 @@
       "audio_cue": "/SE/Death/Bot",
       "effect_spec": "/pa/effects/specs/default_explosion_bot.pfx",
       "effect_scale": 4
+    },
+    "captured": {
+      "effect_spec": "/pa/effects/specs/capture_fx.pfx",
+      "effect_scale": 1.0,
+      "effect_attached": true
     }
   },
   "fx_offsets": [
@@ -176,8 +181,6 @@
     "filename": "/pa/units/commanders/ft_commander/ft_commander.papa",
     "animations": {
       "build_start": "/pa/units/commanders/ft_commander/ft_commander_anim_start.papa",
-      "build_loop": "/pa/units/commanders/ft_commander/ft_commanderbot_anim_build.papa",
-      "build_end": "/pa/units/commanders/ft_commander/ft_commanderbot_anim_end.papa",
       "walk": "/pa/units/commanders/ft_commander/ft_commander_walk.papa",
       "idle": "/pa/units/commanders/ft_commander/ft_commander_idle.papa",
       "aim_up": "/pa/units/commanders/ft_commander/ft_commander_anim_aimUp.papa",

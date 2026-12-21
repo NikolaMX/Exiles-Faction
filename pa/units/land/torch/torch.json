@@ -45,6 +45,11 @@
         "build_complete": {
             "audio_cue": "/SE/Build_Complete/veh",
             "effect_scale": 1.5
+        },
+        "captured": {
+            "effect_spec": "/pa/effects/specs/capture_fx.pfx",
+            "effect_scale": 0.6,
+            "effect_attached": true
         }
     },
     "guard_layer": "WL_AnySurface",

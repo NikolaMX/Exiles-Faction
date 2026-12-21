@@ -171,6 +171,11 @@
         "fired0": {
             "effect_spec": "/pa/units/commanders/exiles_blueberry/a_aftershock_ammo_shockwave.pfx bone_turret",
             "effect_scale": 1.7
+        },
+        "captured": {
+            "effect_spec": "/pa/effects/specs/capture_fx.pfx",
+            "effect_scale": 1.0,
+            "effect_attached": true
         }
     },
     "fx_offsets": [

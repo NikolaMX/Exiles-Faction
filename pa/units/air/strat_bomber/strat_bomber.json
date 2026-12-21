@@ -81,6 +81,11 @@
             "audio_cue": "/SE/Death/Air",
             "effect_spec": "/pa/units/air/base_flyer/base_flyer_death_t2.pfx",
             "effect_scale": 1.0
+        },
+        "captured": {
+            "effect_spec": "/pa/effects/specs/capture_fx.pfx",
+            "effect_scale": 2.3,
+            "effect_attached": true
         }
     },
     "fx_offsets": [

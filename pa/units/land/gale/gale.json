@@ -104,8 +104,13 @@
         },
         "died": {
             "audio_cue": "/SE/Death/Bot",
-            "effect_spec": "/pa/effects/specs/default_explosion_bot_t2.pfx",
+            "effect_spec": "/pa/effects/new_legion_fx/blue_default_explosion.pfx",
             "effect_scale": 1.2
+        },
+        "captured": {
+            "effect_spec": "/pa/effects/specs/capture_fx.pfx",
+            "effect_scale": 0.64,
+            "effect_attached": true
         }
     },
     "audio": {

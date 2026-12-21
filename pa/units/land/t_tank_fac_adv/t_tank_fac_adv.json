@@ -134,5 +134,12 @@
     "UNITTYPE_Advanced",
     "UNITTYPE_Important"
   ],
-  "wait_to_rolloff_time": 0
+  "wait_to_rolloff_time": 0,
+  "events": {
+"captured": {
+      "effect_spec": "/pa/effects/specs/capture_fx_structure.pfx",
+      "effect_scale": 2.5,
+      "effect_attached": true
+    }
+  }
 }

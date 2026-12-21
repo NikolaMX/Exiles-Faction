@@ -163,6 +163,11 @@
         "fired2": {
             "audio_cue": "",
             "effect_spec": ""
+        },
+        "captured": {
+            "effect_spec": "/pa/effects/specs/capture_fx.pfx",
+            "effect_scale": 1.0,
+            "effect_attached": true
         }
     },
     "fx_offsets": [

@@ -4,6 +4,11 @@
     "events": {
         "died": {
             "effect_spec": "/pa/effects/new_legion_fx/legion_explosion_blue.pfx"
+        },
+        "captured": {
+            "effect_spec": "/pa/effects/specs/capture_fx.pfx",
+            "effect_scale": 1.44,
+            "effect_attached": true
         }
     },
     "display_name": "Navigator",

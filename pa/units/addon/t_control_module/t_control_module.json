@@ -62,6 +62,11 @@
             "audio_cue": "/SE/Death/control_point",
             "effect_spec": "/pa/effects/new_legion_fx/blue_building_explosion_large.pfx",
             "effect_scale": 3.0
+        },
+        "captured": {
+            "effect_spec": "/pa/effects/specs/capture_fx_structure.pfx",
+            "effect_scale": 5.0,
+            "effect_attached": true
         }
     },
     "fx_offsets": [

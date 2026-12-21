@@ -163,6 +163,11 @@
         "fired3": {
             "audio_cue": "/SE/Weapons/orb/orb_railgun_fire",
             "effect_spec": "/pa/units/land/t_chimera/muzzle_flash.pfx socket_muzzle_b.r"
+        },
+        "captured": {
+            "effect_spec": "/pa/effects/specs/capture_fx.pfx",
+            "effect_scale": 2.21,
+            "effect_attached": true
         }
     },
     "audio": {

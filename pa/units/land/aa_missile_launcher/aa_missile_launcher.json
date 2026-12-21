@@ -32,6 +32,11 @@
   "events": {
     "fired": {
       "audio_cue": "/SE/Weapons/structure/anti_nuke_launcher_fire"
+    },
+    "captured": {
+      "effect_spec": "/pa/effects/specs/capture_fx_structure.pfx",
+      "effect_scale": 0.97,
+      "effect_attached": true
     }
   },
   "factory": {

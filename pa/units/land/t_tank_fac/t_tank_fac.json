@@ -137,5 +137,12 @@
     "UNITTYPE_FabAdvBuild",
     "UNITTYPE_Custom6"
   ],
-  "wait_to_rolloff_time": 0
+  "wait_to_rolloff_time": 0,
+  "events": {
+"captured": {
+      "effect_spec": "/pa/effects/specs/capture_fx_structure.pfx",
+      "effect_scale": 1.5,
+      "effect_attached": true
+    }
+  }
 }

@@ -84,6 +84,11 @@
             "audio_cue": "/SE/Death/Air",
             "effect_spec": "/pa/effects/new_legion_fx/blue_flyer_death.pfx",
             "effect_scale": 0.5
+        },
+        "captured": {
+            "effect_spec": "/pa/effects/specs/capture_fx.pfx",
+            "effect_scale": 0.97,
+            "effect_attached": true
         }
     },
     "fx_offsets": [

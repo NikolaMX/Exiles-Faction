@@ -45,6 +45,7 @@
     "ORDER_Reclaim",
     "ORDER_Repair",
     "ORDER_Assist",
+    "ORDER_Capture",
     "ORDER_Use"
   ],
   "navigation": {
@@ -77,14 +78,15 @@
     "filename": "/pa/units/exiles/battle_fab_adv/battle_fab_adv.papa",
     "animtree": "/pa/units/exiles/battle_fab_adv/battle_fab_adv_anim_tree.json",
     "animations": {
-      "hover": "/pa/units/exiles/battle_fab_adv/battle_fab_adv_anim_hover.papa",
-      "aim_up": "/pa/units/exiles/battle_fab_adv/battle_fab_adv_anim_aim_up.papa",
-      "aim_down": "/pa/units/exiles/battle_fab_adv/battle_fab_adv_anim_aim_down.papa"
+      "hover": "/pa/units/exiles/battle_fab_adv/battle_fab_adv_anim_hover.papa"
     },
     "walk_speed": 4.0
   },
   "teleportable": {},
   "tools": [
+    {
+      "spec_id": "/pa/units/exiles/battle_fab_adv/battle_fab_adv_tool_capture.json"
+    },
     {
       "spec_id": "/pa/units/exiles/battle_fab_adv/battle_fab_adv_tool_build_arm.json",
       "aim_bone": "bone_turret_fab"
@@ -95,6 +97,11 @@
       "audio_cue": "/SE/Death/Bot",
       "effect_spec": "/pa/effects/new_legion_fx/blue_default_explosion.pfx",
       "effect_scale": 2
+    },
+    "captured": {
+      "effect_spec": "/pa/effects/specs/capture_fx.pfx",
+      "effect_scale": 0.6,
+      "effect_attached": true
     }
   },
   "fx_offsets": [
@@ -107,7 +114,37 @@
       "type": "build",
       "filename": "/pa/units/commanders/exiles_brainiac/brainiac_build_beam_mirror.pfx",
       "bone": "muzzle_fab.r"
-    }
+    },
+    {
+            "type": "capture",
+            "filename": "/pa/effects/specs/capture_spray.pfx",
+            "bone": "muzzle_fab.r",
+            "offset": [
+                0,
+                0,
+                0
+            ],
+            "orientation": [
+                0,
+                0,
+                0
+            ]
+        },
+        {
+            "type": "capture",
+            "filename": "/pa/effects/specs/capture_spray.pfx",
+            "bone": "muzzle_fab.l",
+            "offset": [
+                0,
+                0,
+                0
+            ],
+            "orientation": [
+                0,
+                0,
+                0
+            ]
+        }
   ],
   "audio": {
     "loops": {

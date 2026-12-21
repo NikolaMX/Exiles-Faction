@@ -96,6 +96,11 @@
             
             "effect_spec": "/pa/effects/specs/artillery_muzzle_ground.pfx",
             "effect_scale": 2
+        },
+        "captured": {
+               "effect_spec": "/pa/effects/specs/capture_fx_structure.pfx",
+               "effect_scale": 1.31,
+               "effect_attached": true
         }
     },
     "audio": {

@@ -54,6 +54,11 @@
         "died": {
             "audio_cue": "/SE/Death/Bot",
             "effect_scale": 1.3
+        },
+        "captured": {
+            "effect_spec": "/pa/effects/specs/capture_fx.pfx",
+            "effect_scale": 0.48,
+            "effect_attached": true
         }
     },
     "max_health": 120,

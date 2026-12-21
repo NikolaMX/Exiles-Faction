@@ -182,6 +182,11 @@
         "fired3": {
             "audio_cue": "",
             "effect_spec": "/pa/units/commanders/exiles_taurus/lightning_muzzle_shotgun.pfx socket_leftMuzzle"
+        },
+        "captured": {
+            "effect_spec": "/pa/effects/specs/capture_fx.pfx",
+            "effect_scale": 1.0,
+            "effect_attached": true
         }
     },
     "fx_offsets": [

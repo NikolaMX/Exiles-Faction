@@ -186,6 +186,11 @@
         },"fired2": {
             "audio_cue": "",
             "effect_spec": "/pa/units/land/bot_sniper/bot_sniper_beam_flash.pfx muzzleAA1 /pa/units/land/bot_sniper/bot_sniper_beam_flash.pfx muzzleAA2"
+        },
+        "captured": {
+            "effect_spec": "/pa/effects/specs/capture_fx.pfx",
+            "effect_scale": 1.0,
+            "effect_attached": true
         }
     },
     "fx_offsets": [

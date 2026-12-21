@@ -1,0 +1,4 @@
+{
+    "base_spec": "/pa/tools/base_capture_arm/base_capture_arm.json",
+    "exclude_unit_types": "(Factory | Fabber) - Custom6"
+}

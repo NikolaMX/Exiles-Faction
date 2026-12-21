@@ -89,6 +89,11 @@
     "fired": {
       "audio_cue": "/SE/Weapons/structure/air_defense_flak_fire",
       "effect_spec": "/pa/effects/specs/default_muzzle_flash.pfx socket_rightMuzzle01 /pa/effects/specs/default_muzzle_flash.pfx socket_leftMuzzle01"
+    },
+    "captured": {
+      "effect_spec": "/pa/effects/specs/capture_fx.pfx",
+      "effect_scale": 0.88,
+      "effect_attached": true
     }
   },
   "audio": {

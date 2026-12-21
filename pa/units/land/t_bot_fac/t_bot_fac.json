@@ -88,6 +88,11 @@
     "events": {
         "died": {
             "effect_scale": 1.0
+        },
+        "captured": {
+            "effect_spec": "/pa/effects/specs/capture_fx_structure.pfx",
+            "effect_scale": 1.5,
+            "effect_attached": true
         }
     },
     "audio": {

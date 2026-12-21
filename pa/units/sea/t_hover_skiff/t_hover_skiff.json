@@ -84,7 +84,12 @@
       "audio_cue": "/SE/Death/Sea",
       "effect_spec": "/pa/effects/specs/default_explosion_naval.pfx",
       "effect_scale": 0.6
-    }
+    },
+        "captured": {
+            "effect_spec": "/pa/effects/specs/capture_fx_naval.pfx",
+            "effect_scale": 0.4,
+            "effect_attached": true
+        }
     },
     "fx_offsets": [
         {

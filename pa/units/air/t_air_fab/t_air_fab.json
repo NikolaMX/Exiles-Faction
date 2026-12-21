@@ -96,5 +96,12 @@
     "UNITTYPE_FactoryBuild",
     "UNITTYPE_Basic",
     "UNITTYPE_Custom6"
-  ]
+  ],
+  "events": {
+"captured": {
+      "effect_spec": "/pa/effects/specs/capture_fx.pfx",
+      "effect_scale": 0.64,
+      "effect_attached": true
+    }
+  }
 }
