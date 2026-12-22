@@ -6,6 +6,9 @@
     "description": "!LOC:Remains hidden until evemies get close.",
     "max_health": 1500,
     "build_metal_cost": 225,
+    "production": {
+        "energy": 1
+    },
     "atrophy_rate": 5.0,
     "atrophy_cool_down": 15.0,
     "spawn_layers": "WL_AnyHorizontalGroundOrWaterSurface",
