@@ -179,6 +179,7 @@
     "UNITTYPE_FactoryBuild",
     "UNITTYPE_Recon",
     "UNITTYPE_Radar",
-    "UNITTYPE_Custom6"
+    "UNITTYPE_Custom6",
+    "UNITTYPE_Amphibious"
   ]
 }
