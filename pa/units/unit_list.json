@@ -280,6 +280,8 @@
     "/pa/units/land/can/can.json",
     "/pa/units/land/tin/tin.json",
     "/pa/units/land/tin/dead/tin_ded.json",
+    "/pa/units/land/tin/ai/tin_ai.json",
+    "/pa/units/land/tin/ai/tin_ded_ai.json",
     "/pa/units/land/hyena/hyena.json",
 
 

@@ -1,0 +1,16 @@
+{
+    "base_spec": "/pa/units/land/tin/tin.json",
+    "unit_types": [
+        "UNITTYPE_Bot",
+        "UNITTYPE_Mobile",
+        "UNITTYPE_Offense",
+        "UNITTYPE_Heavy",
+        "UNITTYPE_Land",
+        "UNITTYPE_Basic",
+        "UNITTYPE_FactoryBuild",
+        "UNITTYPE_CannonBuildable",
+        "UNITTYPE_Custom6",
+        "UNITTYPE_NoBuild"
+    ],
+    "spawn_unit_on_death": "/pa/units/land/tin/ai/tin_ded_ai.json"
+}
