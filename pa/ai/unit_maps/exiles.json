@@ -69,7 +69,7 @@
     "ExilesBasicArtilleryBot": {
       "spec_id": "/pa/units/land/hunter/hunter.json"
     },
-    "ExilesTeslaBot": { "spec_id": "/pa/units/land/tin/tin.json" },
+    "ExilesTeslaBot": { "spec_id": "/pa/units/land/tin/ai/tin_ai.json" },
     "ExilesAdvancedAssaultBot": {
       "spec_id": "/pa/units/land/luddite/luddite.json"
     },

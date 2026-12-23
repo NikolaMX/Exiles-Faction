@@ -1,0 +1,4 @@
+{
+    "base_spec": "/pa/units/land/tin/dead/tin_ded_ammo.json",
+    "spawn_unit_on_death": "/pa/units/land/tin/ai/tin_ai.json"
+}
