@@ -24,8 +24,7 @@
         "UNITTYPE_Bot",
         "UNITTYPE_Land",
         "UNITTYPE_Basic",
-        "UNITTYPE_Custom6",
-        "UNITTYPE_SelfDestruct"
+        "UNITTYPE_Custom6"
     ],
     "transportable": {
         "size": 1
