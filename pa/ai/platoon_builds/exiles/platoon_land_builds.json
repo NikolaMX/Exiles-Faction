@@ -25,6 +25,36 @@
       "task_type": "Scout"
     },
     {
+      "name": "Exiles - Land Raid Platoon Jammer",
+      "to_build": "Exiles_Land_Raid_Jammer",
+      "instance_count": -1,
+      "priority": 110,
+      "build_conditions": [
+        [
+          { "test_type": "EnemySurfacePresenceOnPlanet", "boolean": true },
+          {
+            "test_type": "UnitPoolCount",
+            "unit_type_string0": "Mobile & RadarJammer & Custom6",
+            "compare0": ">=",
+            "value0": 1
+          },
+          {
+            "test_type": "UnitPoolCount",
+            "unit_type_string0": "((Bot - Heavy) | (Tank & Heavy & Basic)) & Offense & Mobile & Custom6 - Fabber - AirDefense - OrbitalDefense - Construction - Artillery - Tactical - SelfDestruct - Deconstruction - Titan - RadarJammer",
+            "compare0": ">=",
+            "value0": 1
+          },
+          {
+            "test_type": "CanAttackWithPoolUnitsLand",
+            "string0": "WL_AnySurface",
+            "string1": "WL_AnySurface",
+            "unit_type_string0": "Mobile | Structure"
+          }
+        ]
+      ],
+      "task_type": "LandAttack"
+    },
+    {
       "name": "Exiles - Land Raid Platoon Small",
       "to_build": "Exiles_Land_Raid_Small",
       "instance_count": 1,
