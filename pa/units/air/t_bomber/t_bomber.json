@@ -83,6 +83,11 @@
 		"died": {
 			"audio_cue": "/SE/Death/Air",
 			"effect_scale": 0.75
+		},
+		"captured": {
+			"effect_spec": "/pa/effects/specs/capture_fx.pfx",
+			"effect_scale": 1.3,
+			"effect_attached": true
 		}
 	},
 	"fx_offsets": [

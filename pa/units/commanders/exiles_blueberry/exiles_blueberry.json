@@ -171,6 +171,11 @@
         "fired0": {
             "effect_spec": "/pa/units/commanders/exiles_blueberry/a_aftershock_ammo_shockwave.pfx bone_turret",
             "effect_scale": 1.7
+        },
+        "captured": {
+            "effect_spec": "/pa/effects/specs/capture_fx.pfx",
+            "effect_scale": 1.0,
+            "effect_attached": true
         }
     },
     "fx_offsets": [
@@ -282,22 +287,14 @@
                 "flag": "vel_changed",
                 "should_start_func": "is_moving",
                 "should_stop_func": "is_not_moving"
-            },
-            "selection_response": {
-                "cue": "/SE/Selection/commander"
-            },
-            "sing_selection_response": {
-                "cue": "/SE/UI/plus/sing"
             }
         },
-        "selection_icon": {
-            "diameter": 6
+        "selection_response": {
+            "cue": "/SE/Selection/commander"
         },
-        "mesh_bounds": [
-            12,
-            12,
-            12
-        ]
+        "sing_selection_response": {
+            "cue": "/SE/UI/plus/sing"
+        }
     },
     "catalog_object_name": "TankAeson",
     "client": {

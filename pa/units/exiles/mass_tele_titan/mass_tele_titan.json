@@ -33,6 +33,11 @@
         "died": {
             "audio_cue": "/SE/Death/delta_v",
             "effect_spec": ""
+        },
+        "captured": {
+            "effect_spec": "/pa/effects/specs/capture_fx.pfx",
+            "effect_scale": 4.21,
+            "effect_attached": true
         }
     },
     "has_death_effects": true,

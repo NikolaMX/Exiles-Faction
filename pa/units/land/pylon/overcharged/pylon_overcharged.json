@@ -92,5 +92,12 @@
 				0
 			]
 		}
-	]
+	],
+	"events": {
+"captured": {
+			"effect_spec": "/pa/effects/specs/capture_fx_structure.pfx",
+			"effect_scale": 0.42,
+			"effect_attached": true
+		}
+	}
 }

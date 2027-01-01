@@ -69,10 +69,10 @@
             "aim_bone": "bone_root",
             "projectiles_per_fire": 4,
             "muzzle_bone": [
-                "socket_muzzle01",
-                "socket_muzzle02",
-                "socket_muzzle01",
-                "socket_muzzle02"
+                "bone_muzzle1",
+                "bone_muzzle2",
+                "bone_muzzle1",
+                "bone_muzzle2"
             ]
         }
     ],
@@ -82,13 +82,18 @@
         },
         "fired": {
             "audio_cue": "/SE/Weapons/sea/attack_sub_fire",
-            "effect_spec": "/pa/effects/specs/tank_muzzle_flash.pfx socket_muzzle01",
+            "effect_spec": "/pa/effects/specs/tank_muzzle_flash.pfx bone_muzzle1",
             "effect_scale": 5.0
         },
         "died": {
             "audio_cue": "/SE/Death/Sea_sub",
             "effect_spec": "/pa/effects/specs/default_explosion_naval_sub.pfx",
             "effect_scale": 1.5
+        },
+        "captured": {
+            "effect_spec": "/pa/effects/specs/capture_fx_naval.pfx",
+            "effect_scale": 0.87,
+            "effect_attached": true
         }
     },
     "audio": {

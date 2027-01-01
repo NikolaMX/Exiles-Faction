@@ -50,6 +50,11 @@
         },
         "died": {
             "audio_cue": "/SE/Death/Factory"
+        },
+        "captured": {
+            "effect_spec": "/pa/effects/specs/capture_fx_structure.pfx",
+            "effect_scale": 0.7,
+            "effect_attached": true
         }
     },
     

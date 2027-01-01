@@ -98,7 +98,12 @@
   ],
   "events": {
     "build_complete": { "audio_cue": "/SE/Build_Complete/radar" },
-    "died": { "audio_cue": "/SE/Death/radar", "effect_scale": 0.5 }
+    "died": { "audio_cue": "/SE/Death/radar", "effect_scale": 0.5 },
+    "captured": {
+      "effect_spec": "/pa/effects/specs/capture_fx_structure.pfx",
+      "effect_scale": 0.4,
+      "effect_attached": true
+    }
   },
   "fx_offsets": [
     {

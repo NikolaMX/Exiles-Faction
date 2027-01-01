@@ -62,6 +62,11 @@
       "audio_cue": "",
       "effect_spec": "/pa/units/air/solar_drone/solar_drone_muzzle_flash.pfx muzzle00",
       "effect_scale": 5
+    },
+    "captured": {
+      "effect_spec": "/pa/effects/specs/capture_fx.pfx",
+      "effect_scale": 0.66,
+      "effect_attached": true
     }
   },
   "fx_offsets": [

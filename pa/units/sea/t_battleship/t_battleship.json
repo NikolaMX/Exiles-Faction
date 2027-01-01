@@ -136,6 +136,11 @@
             "audio_cue": "/SE/Weapons/sea/T2_battleship_fire",
             "effect_spec": "/pa/units/sea/t_battleship/muzzle_flash.pfx muzzle_4.r /pa/units/sea/t_battleship/muzzle_flash.pfx muzzle_4.m /pa/units/sea/t_battleship/muzzle_flash.pfx muzzle_4.l",
             "effect_scale": 5.0
+        },
+        "captured": {
+            "effect_spec": "/pa/effects/specs/capture_fx_naval.pfx",
+            "effect_scale": 1.5,
+            "effect_attached": true
         }
     },
     "audio": {

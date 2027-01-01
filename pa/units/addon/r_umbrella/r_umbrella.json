@@ -86,7 +86,12 @@
     "fired1": {
       "audio_cue": "/SE/Weapons/orb/umbrella_mis_anti_unitcannon_fire"
     },
-    "died": { "audio_cue": "/SE/Death/structure_small", "effect_scale": 1.0 }
+    "died": { "audio_cue": "/SE/Death/structure_small", "effect_scale": 1.0 },
+    "captured": {
+      "effect_spec": "/pa/effects/specs/capture_fx_structure.pfx",
+      "effect_scale": 1.03,
+      "effect_attached": true
+    }
   },
   "lamps": [
     {

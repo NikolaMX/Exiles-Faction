@@ -92,6 +92,11 @@
             "audio_cue": "/SE/Death/Bot",
             "effect_spec": "/pa/effects/new_legion_fx/blue_default_explosion.pfx",
             "effect_scale": 1.0
+        },
+        "captured": {
+            "effect_spec": "/pa/effects/specs/capture_fx.pfx",
+            "effect_scale": 0.9,
+            "effect_attached": true
         }
     },
     "fx_offsets": [
@@ -108,27 +113,7 @@
                 0,
                 0
             ]
-        },
-        {
-            "type": "fired",
-            "filename": "/pa/units/land/luddite/strafer_jets.pfx",
-            "bone": "socket_right_muzzle",
-            "orientation": [
-                0,
-                180,
-                0
-            ]
-          },
-          {
-            "type": "fired",
-            "filename": "/pa/units/land/luddite/strafer_jets.pfx",
-            "bone": "socket_left_muzzle",
-            "orientation": [
-                0,
-                180,
-                0
-            ]
-          }
+        }
     ],
     "audio": {
         "loops": {

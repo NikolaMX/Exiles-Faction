@@ -1,0 +1,15 @@
+{
+    "base_spec": "/pa/units/exiles_base/base_capture_arm.json",
+    "continuous_rate": 50,
+    "capture_lock_time": 2,
+    "auto_capture": true,
+    "continuous_demand": {
+        "energy": 800,
+        "metal": 0
+    },
+    "max_range": 50,
+    "yaw_rate": 90,
+    "pitch_rate": 90,
+    "yaw_range": 180,
+    "pitch_range": 180
+}

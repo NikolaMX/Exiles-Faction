@@ -27,6 +27,7 @@
         "UNITTYPE_Mobile",
         "UNITTYPE_Land",
         "UNITTYPE_Basic",
+        "UNITTYPE_Artillery",
         "UNITTYPE_FactoryBuild"
     ],
     "transportable": {
@@ -82,6 +83,11 @@
         },
         "died": {
             "audio_cue": "/SE/Death/Veh"
+        },
+        "captured": {
+            "effect_spec": "/pa/effects/specs/capture_fx.pfx",
+            "effect_scale": 0.5,
+            "effect_attached": true
         }
     },
     "audio": {

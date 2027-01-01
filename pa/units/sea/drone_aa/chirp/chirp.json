@@ -43,6 +43,11 @@
       "audio_cue": "/SE/Weapons/bot/sniper_fire_anti_tac",
       "effect_scale": 1,
       "effect_spec": ""
+    },
+    "captured": {
+      "effect_spec": "/pa/effects/specs/capture_fx_naval.pfx",
+      "effect_scale": 0.4,
+      "effect_attached": true
     }
   },
  "fx_offsets": [

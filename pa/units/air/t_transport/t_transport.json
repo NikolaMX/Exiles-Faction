@@ -32,6 +32,11 @@
         },
         "child_detached": {
             "audio_cue": "/SE/Movement/air/transport_unload"
+        },
+        "captured": {
+            "effect_spec": "/pa/effects/specs/capture_fx.pfx",
+            "effect_scale": 1.45,
+            "effect_attached": true
         }
     },
     "audio": {

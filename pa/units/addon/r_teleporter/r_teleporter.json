@@ -70,7 +70,12 @@
       "audio_cue": "/SE/Buildings/teleporter_disabled",
       "effect_spec": "/pa/units/land/teleporter/teleporter_power_down.pfx bone_innerRingMaster"
     },
-    "died": { "audio_cue": "/SE/Death/Factory", "effect_scale": 1.5 }
+    "died": { "audio_cue": "/SE/Death/Factory", "effect_scale": 1.5 },
+    "captured": {
+      "effect_spec": "/pa/effects/specs/capture_fx_structure.pfx",
+      "effect_scale": 2.35,
+      "effect_attached": true
+    }
   },
   "audio": {
     "loops": {

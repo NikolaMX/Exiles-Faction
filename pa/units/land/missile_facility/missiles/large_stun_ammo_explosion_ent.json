@@ -9,6 +9,6 @@
     },
     "spawn_response": {
         "audio_cue": "/SE/Weapons/air/titan_air_fire",
-        "effect_spec": "/pa/units/base/stun_huge/bot_freeze_ammo.hit.pfx"
+        "effect_spec": "/pa/units/base/stun_huge/bot_freeze_ammo_hit.pfx"
     }
 }

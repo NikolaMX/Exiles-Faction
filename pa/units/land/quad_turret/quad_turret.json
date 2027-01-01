@@ -71,6 +71,11 @@
         "died": {
             "audio_cue": "/SE/Death/structure_small",
             "effect_scale": 0.6
+        },
+        "captured": {
+            "effect_spec": "/pa/effects/specs/capture_fx_structure.pfx",
+            "effect_scale": 0.4,
+            "effect_attached": true
         }
     },
     "selection_icon": {

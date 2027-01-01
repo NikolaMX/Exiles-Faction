@@ -86,7 +86,7 @@
     "tools": [
         {
             "spec_id": "/pa/units/land/t_bot_fab_adv/adv_build_arm.json",
-            "aim_bone": "socket_aim"
+            "aim_bone": "bone_turret"
         }
     ],
     "events": {
@@ -96,6 +96,11 @@
         "died": {
             "audio_cue": "/SE/Death/Bot",
             "effect_scale": 0.8
+        },
+        "captured": {
+            "effect_spec": "/pa/effects/specs/capture_fx.pfx",
+            "effect_scale": 0.5,
+            "effect_attached": true
         }
     },
     "audio": {

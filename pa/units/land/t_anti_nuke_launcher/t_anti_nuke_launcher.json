@@ -68,6 +68,11 @@
         "died": {
             "audio_cue": "/SE/Death/Factory",
             "effect_spec": "/pa/effects/new_legion_fx/blue_building_explosion.pfx"
+        },
+        "captured": {
+            "effect_spec": "/pa/effects/specs/capture_fx_structure.pfx",
+            "effect_scale": 0.71,
+            "effect_attached": true
         }
     },
     "audio": {

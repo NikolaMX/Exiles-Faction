@@ -86,6 +86,11 @@
             "audio_cue": "/SE/Death/Veh",
             "effect_spec": "/pa/effects/new_legion_fx/blue_default_explosion.pfx",
             "effect_scale": 1.0
+        },
+        "captured": {
+            "effect_spec": "/pa/effects/specs/capture_fx.pfx",
+            "effect_scale": 0.75,
+            "effect_attached": true
         }
     },
     "audio": {
