@@ -3,22 +3,6 @@
     "Exiles_Bot_Scout": {
       "units": [{ "unit_types": "Bot & Scout & Custom6", "max_count": 1 }]
     },
-    "Exiles_Land_Raid_Jammer": {
-      "units": [
-        {
-          "unit_types": "((Bot - Heavy) | (Tank & Heavy & Basic)) & Offense & Mobile & Custom6 - Fabber - AirDefense - OrbitalDefense - Construction - Artillery - Tactical - SelfDestruct - Deconstruction - Titan - RadarJammer",
-          "min_count": 1,
-          "max_count": 3,
-          "squad": "Fast"
-        },
-        {
-          "unit_types": "Mobile & RadarJammer & Custom6",
-          "min_count": 1,
-          "max_count": 1,
-          "squad": "Defense"
-        }
-      ]
-    },
     "Exiles_Land_Raid_Small": {
       "units": [
         {
